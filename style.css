@@ -149,8 +149,8 @@ nav a:hover {
 /* Inline prose links and item-heading links get a subtle underline so they
    read as clickable */
 .intro p a,
-section p a,
-section li a,
+section p a:any-link,
+section li a:any-link,
 .edu h3 a,
 .publication h3 a,
 .talk h3 a,
