@@ -1,4 +1,12 @@
 # Cloudflare Pages response headers (this file itself is not served).
+# Security headers for every page. Scripts and beacons are limited to this site
+# and GoatCounter; inline styles are allowed because the MathML equations use
+# them. A new external script, font or embed must be added here or it is blocked.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://fabioconcina.goatcounter.com; connect-src 'self' https://fabioconcina.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+
 # Authoring sources are deployed like everything else; keep them out of search
 # results. Pages redirects *.html to the extensionless URL, so list both.
 /blog/_template
