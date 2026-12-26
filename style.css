@@ -18,6 +18,8 @@
     --rule: #e0e0e0;
     --underline: #bbb;
     --code-bg: #f0f0f0;
+    --note-bg: #efefef;
+    --note-border: #d6d6d6;
     --quote-border: #ccc;
     --accent: #0088b7;
 }
@@ -362,9 +364,39 @@ footer nav a:hover {
     padding: 0 0.15em;
 }
 
+/* Dated update notes: a tinted panel, set apart from the essay itself */
 .blog-post .post-update {
+    margin-top: 3rem;
+    padding: 1.25rem 1.4rem;
+    background-color: var(--note-bg);
+    border: 1px solid var(--note-border);
+    border-radius: 6px;
+}
+
+.blog-post .post-update p {
     font-size: 0.9rem;
-    margin-top: 2.5rem;
+    line-height: 1.6;
+    color: var(--body);
+    margin: 0 0 0.75rem;
+}
+
+.blog-post .post-update > p:last-child,
+.blog-post .post-update blockquote p {
+    margin-bottom: 0;
+}
+
+.blog-post .post-update .update-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.5rem;
+}
+
+.blog-post .post-update blockquote + .update-label {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--quote-border);
 }
 
 .footnotes-sep {
@@ -500,6 +532,8 @@ footer nav a:hover {
         --rule: #333;
         --underline: #666;
         --code-bg: #1e1e1e;
+        --note-bg: #282828;
+        --note-border: #4a4a4a;
         --quote-border: #555;
         --shift-year: #e8e8e8;
         --shift-what: #bbb;
