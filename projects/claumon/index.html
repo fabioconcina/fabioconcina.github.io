@@ -41,7 +41,7 @@
 
             <figure>
                 <img src="/static/img/claumon-session-forecast.png" alt="claumon session-window forecast showing projected utilization at reset with an 80% credible interval" width="1840" height="1112">
-                <figcaption>The session-window forecast: projected utilization at reset with an 80% credible interval.</figcaption>
+                <figcaption>The session-window forecast (model v2.0): projected utilization at reset with an 80% credible interval.</figcaption>
             </figure>
 
             <p>The forecaster reads utilization snapshots from the Claude OAuth usage API for each open rate-limit window (session, weekly, per-model weekly). For each gauge, it estimates demand at reset with an 80% credible interval, plus a median ETA to a threshold when more than half the simulated paths reach it before reset.</p>
